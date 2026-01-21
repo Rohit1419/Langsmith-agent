@@ -1,0 +1,12 @@
+[project]
+name = "langsmith-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "langchain>=1.2.6",
+    "langchain-community>=0.4.1",
+    "langsmith>=0.6.4",
+    "python-dotenv>=1.2.1",
+]
